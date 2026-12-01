@@ -17,7 +17,7 @@
     "express": "^4.16.3",
     "isomorphic-fetch": "^2.2.1",
     "node-fetch": "^2.1.2",
-    "nodemon": "^1.17.4",
+    "nodemon": "^3.1.14",
     "react-router-dom": "^4.2.2",
     "redux-saga": "^0.16.0"
   },
